@@ -25,8 +25,9 @@ Every assembly and every single part of the AC rotary table, exported directly f
 |---|---|
 | [docs/](docs/README.md) | Project documentation (translated from masdrive.ch) and suggested GitHub topics |
 | [bom/](bom/README.md) | Structured bill of materials with costs (Excel and markdown view) |
-| [cad/](cad/README.md) | CAD data: SolidWorks 2022 (native), Fusion 360 (.f3d) and STEP export |
+| [cad/](cad/README.md) | CAD files: SolidWorks/Fusion 360 downloads, STEP export, GrabCAD link |
 | [images/](images/) | Renderings |
+| [CHANGELOG.md](CHANGELOG.md) | Version history of the table / repository |
 | [DISCLAIMER.md](DISCLAIMER.md) | Safety notes, no warranty, no liability |
 | [LICENSE](LICENSE) / [LICENSE-docs](LICENSE-docs) | CERN-OHL-S-2.0 / CC BY-SA 4.0 |
 
@@ -45,10 +46,9 @@ The masdrive page does not publish numeric specifications (travel, dimensions, r
 
 ![MyCNC V4 with the AC rotary table on the machine bed (CAD view)](images/v4-overview-cad-with-ac-table.jpg)
 
-## CAD
+## CAD files
 
-- In this repository: [cad/](cad/README.md) – SolidWorks 2022 assembly `ABC-Table-BG.SLDASM`, Fusion 360 `ABC-Table-BG v1 v13.f3d`, STEP `ABC-Table-BG.STEP`
-- On GrabCAD: [Table for 5 Axis CNC with 2 Rotary Axis](https://grabcad.com/library/table-for-5-axis-cnc-with-2-rotary-axis-1)
+**CAD files:** the complete model is available as a neutral [STEP export](cad/step/ABC-Table-BG.step) in this repository and as native SolidWorks and Fusion 360 downloads (plus the same STEP) on the [v1.0 release](https://github.com/mallemann/ac-rotary-table/releases/tag/v1.0). See [cad/README.md](cad/README.md) for downloads, how to open them, and third-party parts notes. Also on GrabCAD: [Table for 5 Axis CNC with 2 Rotary Axis](https://grabcad.com/library/table-for-5-axis-cnc-with-2-rotary-axis-1).
 
 ## Videos
 
@@ -68,7 +68,7 @@ Videos of the table in action (milling with both rotary axes) are on the [masdri
 | Hardware design (mechanical design, CAD) | [CERN-OHL-S-2.0](LICENSE) – CERN Open Hardware Licence Version 2, Strongly Reciprocal |
 | Documentation, text and images | [CC BY-SA 4.0](LICENSE-docs) – Creative Commons Attribution-ShareAlike 4.0 International |
 
-In short: you may build, modify and share the design, also in modified form, as long as you credit the original and publish your changes under the same terms. Both licenses exclude any warranty and liability. Third-party vendor models included in the CAD files (e.g. bearings, worm gear set, motor) remain the property of their owners and are not covered by these licenses – see [cad/README.md](cad/README.md#third-party-parts).
+In short: you may build, modify and share the design, also in modified form, as long as you credit the original and publish your changes under the same terms. Both licenses exclude any warranty and liability. The native CAD files are distributed as release downloads and via GrabCAD (GrabCAD terms apply there). Third-party vendor models included in the CAD files remain the property of their owners and are not covered by these licenses — see [cad/README.md](cad/README.md#third-party-parts).
 
 ## Author
 

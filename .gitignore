@@ -23,8 +23,17 @@ Desktop.ini
 *.dwl
 *.dwl2
 *.f3d.bak
+*.FCStd1
 *.lck
 
-# Archives
+# Native CAD files: never commit them. They are published as GitHub release assets
+# (see cad/README.md). Neutral STEP exports (*.step, *.stp) are allowed.
+*.[Ss][Ll][Dd][Pp][Rr][Tt]
+*.[Ss][Ll][Dd][Aa][Ss][Mm]
+*.[Ss][Ll][Dd][Dd][Rr][Ww]
+*.[Ff]3[Zz]
+*.[Ff]3[Dd]
+
+# Archives and exports
 *.zip
 *.7z
