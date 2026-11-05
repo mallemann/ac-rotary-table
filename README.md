@@ -2,6 +2,10 @@
 
 ![CAD rendering of the AC rotary table with two rotary axes for 5-axis CNC](images/ac-rotary-table-5-axis-cnc-rendering.png)
 
+**Video: the AC rotary table in 5-axis machining** (click to play, MP4, 12 s)
+
+[![Video: AC rotary table during 5-axis machining on the MyCNC router](images/ac-table-5-axis-machining-video.jpg)](https://masdrive.ch/myprojects/assets/media/2018/08/ac-rundtisch-5-achsen-bearbeitung.mp4)
+
 An open-source hardware **4th/5th axis rotary table** for a **DIY CNC** router: a compact **AC rotary table** (trunnion-style table with two rotary axes, A tilt + C rotation) that extends a hobby 3-axis CNC router to **4-axis and 5-axis** machining. It can be used as a single additional rotary axis (4th axis) or as a unit with two rotary axes in AC or BC configuration.
 
 The goal was a compact and affordable solution that can be mounted on the existing CNC router when needed. It allows machining workpieces from several sides, producing positioned features, engraving cylindrical parts and gaining first experience with simultaneous multi-axis machining. The project is deliberately a DIY development platform – not a commercial series product but a continuously evolving concept for learning, testing and rebuilding.
