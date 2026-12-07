@@ -1,3 +1,5 @@
+🇩🇪 [Deutsch](README.de.md) | 🇬🇧 **English**
+
 # AC Rotary Table – 4th/5th Axis Rotary Table (Trunnion) for DIY CNC 5-Axis Machining
 
 ![CAD rendering of the AC rotary table with two rotary axes for 5-axis CNC](images/ac-rotary-table-5-axis-cnc-rendering.png)
